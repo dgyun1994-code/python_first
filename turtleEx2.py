@@ -12,10 +12,10 @@ def screenMidClick(x, y):
     print("마우스 미드 버튼 눌림! ", x, y)
     global r, g, b
     tSize = random.randrange(1, 10)
-    turtle.shapesize(tSize)
+    turtle.shapesize(tSize) # 커서 크기 변경
     r = random.random()
-    h = random.random()
-    g  = random.random()
+    g = random.random()
+    b = random.random()
 
 def screenRightClick(x, y):
     # 마우스 오른쪽 버튼을 클릭하면 콘솔창에 "마우스 오른쪽 버튼 눌림! "과 좌표값 출력하세요.
