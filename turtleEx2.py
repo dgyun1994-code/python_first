@@ -38,3 +38,4 @@ turtle.onscreenclick(screenMidClick, 2)
 turtle.onscreenclick(screenRightClick, 3)
 
 turtle.done()
+

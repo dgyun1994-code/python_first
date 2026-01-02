@@ -40,7 +40,7 @@ str2 = "Hello"
 print(str1 != str2) # True
 
 str3 = "홍길동"
-str4 = "홀 길동"
+str4 = "홍 길동"
 print(str3 != str4) # True
 
 
@@ -51,3 +51,14 @@ print(a > 5 and b > 300) # False
 print(b >= 100 and not (a < 200)) # False
 
 
+# 비트 연산자 : 정수를 2진수로 바꾸어 비트단위로 연산하는 연산자
+a = 5
+b = 3
+
+print(a & b)  # 비트 and
+print(a | b)  # 비트 or
+print(a ^ b)  # 비트 xor
+print(~a)     # 비트 not
+
+print(a >> 2)  # a를 2진수로 바꾸어 오른쪽으로 2번 이동
+print(a << 3)  # a를 2진수로 바꾸어 왼쪽으로 3번 이동
