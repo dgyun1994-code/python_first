@@ -42,3 +42,12 @@ print(str1 != str2) # True
 str3 = "홍길동"
 str4 = "홀 길동"
 print(str3 != str4) # True
+
+
+# 논리 연산자 : 2개 이상의 비교연산식을 하나로 묶어 하나의 참/거짓 결과를 얻을 때 사용
+a, b = 100, 200
+
+print(a > 5 and b > 300) # False
+print(b >= 100 and not (a < 200)) # False
+
+
