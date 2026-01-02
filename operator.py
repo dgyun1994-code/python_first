@@ -29,3 +29,16 @@ print(x) # 7
 x /= 7 # x = x / 7
 print(x) # 1
 
+# 3. 관계 연산자 : (비교 연산자) - 결과값이 참 (True) 또는 거짓 (False)로 나오는 연산자. 조건문이나 반복문에서 사용된다.
+
+a, b = 100, 200
+print( a == b, a != b, a > b, a <= b) # False, True, False, True
+print(a > 5) # True. 상수와 비교할 때는 무조건 변수가 왼쪽.
+
+str1 = "hello"
+str2 = "Hello"
+print(str1 != str2) # True
+
+str3 = "홍길동"
+str4 = "홀 길동"
+print(str3 != str4) # True
