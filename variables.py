@@ -35,3 +35,5 @@ print(str1)
 str2 ="""파이썬은 
 재밌네"""
 print(str2)
+
+
