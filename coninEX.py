@@ -3,8 +3,8 @@
 # 예 : (유저에게 입력받은 값 : 2670원 )
 
 # 0) 필요한 변수를 선언한다. 
-#  user_money = 0, coin500 =0, coin100 = 0, coin50 = 0, coin10 = 0
-user_money, coin500, coin100, coin50, coin10 = 0, 0, 0, 0, 0   # 초기화 시키는 이유 : 잘못된 남아 있는 값(쓰레기 값)이 있을 수 있으므로.
+user_money = 0, coin500 =0, coin100 = 0, coin50 = 0, coin10 = 0
+# user_money, coin500, coin100, coin50, coin10 = 0, 0, 0, 0, 0   # 초기화 시키는 이유 : 잘못된 남아 있는 값(쓰레기 값)이 있을 수 있으므로.
 
 # 1) 유저에게 교환할 돈을 입력받는다. 
 user_money = int(input("교환할 돈을 입력하세요 >> "))
