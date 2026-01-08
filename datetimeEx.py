@@ -25,6 +25,6 @@ print(userInputDate)
 
 today = date.today()
 
-diffDays = (today - userInputDate).day
+diffDays = (today - userInputDate).days
 
 print(diffDays, "일 지났습니다!")
