@@ -46,11 +46,69 @@
 
 
 #######################################################################
-# 선생님 풀이
+# # 선생님 풀이 (in 연산자 사용)
+# import random
+
+# def isDuplicate(num):
+#     return num in lotto  # 있으면 True, 없으면 False
+
+# lotto = [] # 로또 번호 저장될 리스트
+
+# while len(lotto) < 6:  # 로또 번호가 6개가 저장될 때 까지 반복
+#     num = random.randint(1, 45)  # 1~45까지의 랜덤 번호 추첨
+#     isDuplicate(num)
+#     if isDuplicate(num):
+#         continue
+#     else:  # 중복되지 않음
+#         lotto.append(num)  # 저장
+        
+# lotto.sort()
+# print('이번주 로또 번호: ', lotto)
+
+
+####################################################################
+# in 연산자 사용 불가 모드
+# import random
+
+# def isDuplicate(num):
+#     # for i in range(len(lotto)):
+#     #     if num == lotto[i]:
+#     #         True
+#     #     else:
+#     #         False
+#     real = True
+#     while real:
+#         if num == lotto[len(lotto):]:
+#             return True
+#             real = False
+#         else:
+#             return False
+#             real = False
+
+# lotto = []
+
+# while len(lotto) < 6:
+#     num = random.randint(1, 45)
+#     lotto.append(num)
+#     isDuplicate(num)
+#     if isDuplicate(num):
+#         continue
+
+# lotto.sort()
+# print('이번주 로또 번호: ', lotto)
+
+
+##################################################################
+# 선생님 풀이 (in 연산자 사용불가)
 import random
 
 def isDuplicate(num):
-    return num in lotto  # 있으면 True, 없으면 False
+    i = 0
+    while i < len(lotto):
+        if lotto[i] == num:
+            return True
+        i += 1
+    return False
 
 lotto = [] # 로또 번호 저장될 리스트
 
