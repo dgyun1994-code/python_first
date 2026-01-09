@@ -57,6 +57,9 @@
 # 생성자를 만들고, 생성자에서 상품명, 중량, 가격을 각각 초기화 할 수 있도록 만드세요
 # Snack은 displayInfo() 메서드를 가지고있고, displayInfo 메서드를 호출하면 상품명, 중량, 가격이 출력된다.
 
+
+########구분줄########
+
 class Snack :
     productName = ""
     weight = 0.0
@@ -76,3 +79,9 @@ class Snack :
     def displayInfo(self) :
         print(f"상품명 : {self.productName}, 중량 : {self.weight}, 가격 : {self.price}, 꽈자 갯수 : {Snack.cnt}, 영양성분 : {self.nutrition}")
 
+    def to_dict(self):
+        return {"productName" : self.productName,
+                "weight" : self.weight,
+                "price" : self.price,
+                "nutrition" : self.nutrition
+                }
