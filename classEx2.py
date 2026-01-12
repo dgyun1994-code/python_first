@@ -59,6 +59,7 @@
 
 
 ########구분줄########
+import json
 
 class Snack :
     productName = ""
@@ -85,3 +86,10 @@ class Snack :
                 "price" : self.price,
                 "nutrition" : self.nutrition
                 }
+    
+    def to_json(self, pretty=False):
+        return json.dumps(
+            self.to_dict(),
+            ensure_ascii=True,
+            indent=2 if pretty else None  # indent(들여쓰기)
+        )
